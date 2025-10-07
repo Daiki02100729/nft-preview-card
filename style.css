@@ -1,0 +1,139 @@
+@charset "utf-8";
+
+:root {
+  --blue-500: hsl(215, 51%, 70%);
+  --cyan-400: hsl(178, 100%, 50%);
+  --blue-950: hsl(217, 54%, 11%);
+  --blue-900: hsl(216, 50%, 16%);
+  --blue-800: hsl(215, 32%, 27%);
+  --line: hsl(215, 32%, 27%);
+  --white: hsl(0, 0%, 100%);
+  --ff: "Outfit", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+/* ===== Reset ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: var(--ff);
+}
+
+body {
+  padding: 1.5rem;
+  background: var(--blue-950);
+  font-weight: 400;
+  font-size: 16px;
+  color: var(--blue-500);
+
+}
+
+.card {
+  margin: 0 auto;
+  background: var(--blue-900);
+  border-radius: 1rem;
+  max-width: 320px;
+  padding: 0.8rem 1rem;
+}
+
+.head-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: hsla(178, 100%, 50%, .45);
+  opacity: 0;
+  transition: opacity .2s ease;
+}
+
+.title {
+  margin: 1rem 0.6rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.title a {
+  text-decoration: none;
+  color: var(--white);
+}
+
+.title a:hover,
+.title a:focus-visible {
+  color: var(--cyan);
+}
+
+.desc {
+  margin-left: 0.6rem;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0.6rem;
+}
+
+.price,
+.time {
+  display: flex;
+  gap: .5rem;
+}
+
+.divider {
+  border: 0;
+  height: 1px;
+  background: var(--line);
+  margin: 0.8rem 0.6rem;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.profile img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid #fff;
+}
+
+.profile p {
+  font-size: .95rem;
+}
+
+.profile a {
+  text-decoration: none;
+  color: var(--white);
+}
+
+
+.profile a:hover,
+.profile a:focus-visible {
+  color: var(--cyan);
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
